@@ -1,0 +1,56 @@
+Step 1. Open Ubuntu (WSL2)
+
+Step 2. Update Ubuntu
+sudo apt update
+sudo apt upgrade -y
+
+Step 3. Install LaTeX
+sudo apt install texlive-latex-recommended texlive-latex-extra texlive-fonts-recommended latexmk -y
+
+This installs:
+texlive-latex-recommended – essential LaTeX packages.
+texlive-latex-extra – additional LaTeX packages.
+texlive-fonts-recommended – recommended fonts.
+latexmk – automatic compilation tool.
+
+Step 4. Verify installation
+Run these commands separately:
+pdflatex --version
+xelatex --version
+latexmk --version
+
+Step 5. Install VS Code extensions
+Install WSL extension
+Install LaTeX Workshop extesion
+
+Step 7. Create your first LaTeX document
+see document main.tex in this folder
+
+
+Step 8. Compile your document
+In VS Code:
+Open main.tex.
+Press Ctrl + Alt + B.
+Wait for compilation.
+Open the generated PDF preview.
+
+Alternatively, compile from Ubuntu:
+latexmk -pdf main.tex
+
+Step 9. Clean temporary files (optional)
+After compilation, LaTeX generates temporary files. You can clean them with:
+latexmk -c
+
+
+Note
+Start with this installation rather than texlive-full. 
+It is a good balance between disk space and functionality. 
+You can always install additional LaTeX packages later.
+
+Good luck with your PhD. 
+May Allah, one and only God, help you, your family and all believers
+in this life and on the Day of judgement. May Allah the Greatest guide us to the Jannah Firdews
+and save us from Jahannam and His punishment.
+
+
+
