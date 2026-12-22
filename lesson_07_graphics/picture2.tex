@@ -1,6 +1,7 @@
 \documentclass{article}
 \usepackage[T1]{fontenc}
 \usepackage{graphicx}
+\usepackage{lipsum}
 
 \begin{document}
 This picture
@@ -34,4 +35,18 @@ is an imported photo.is an imported photo.
 is an imported photo.is an imported photo.is an imported photo.
 is an imported photo.is an imported photo. is an imported photo.
 is an imported photo.
+
+\begin{center}
+    \includegraphics[clip, trim = 50 100 200 100]{plum.jpeg}
+\end{center}
+
+\begin{center}
+    \includegraphics[scale=0.3]{plum.jpeg}
+\end{center}
+\begin{center}
+    \includegraphics[scale=0.3, angle=-30]{plum.jpeg}
+\end{center}
+
+\lipsum
+
 \end{document}
