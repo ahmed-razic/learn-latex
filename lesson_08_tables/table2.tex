@@ -1,0 +1,58 @@
+\documentclass{article}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{array}
+\usepackage{lipsum}
+\setlipsum{language=english}
+\usepackage{booktabs}
+
+\begin{document}
+\begin{tabular}{lp{9.5cm}}
+    Item 1 & \lipsum[1] \\
+    Item 2 & \lipsum[1] \\    
+\end{tabular}
+
+\vspace{1cm}
+
+\begin{tabular}{*{5}{l}}
+    \toprule
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \midrule
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \midrule
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \bottomrule
+\end{tabular}
+
+\vspace{1cm}
+
+\vspace{1cm}
+
+\begin{tabular}{*{5}{l}}
+    \toprule
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \addlinespace
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \midrule
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \cmidrule{2-4}
+    Item One & Item Two & Item Three & Item Four & Item Five \\    
+    \cmidrule(r){2-4}
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \cmidrule(l){2-4}
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \cmidrule(lr){2-4}
+    Item One & Item Two & Item Three & Item Four & Item Five \\
+    \bottomrule
+\end{tabular}
+
+\vspace{1cm}
+
+\end{document}
