@@ -1,6 +1,24 @@
 \documentclass{article}
 \usepackage[T1]{fontenc}
+\usepackage{natbib}
 
 \begin{document}
-    Start of document.
+Start of document.
+
+The mathematics showcase is from \citet{Graham1995}, whereas
+there is some chemistry in \citet{Thomas2008}.
+
+\vspace{2cm}
+
+Some parenthetical citations: \citep{Graham1995}
+and then \citep[p.~56]{Thomas2008}.
+
+\vspace{2cm}
+
+\citep[See][pp.~45--48]{Graham1995}
+
+Together \citep{Graham1995,Thomas2008}
+
+\bibliographystyle{plainnat}
+\bibliography{learnlatex1}
 \end{document}
