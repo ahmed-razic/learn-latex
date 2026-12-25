@@ -2,6 +2,23 @@
 \usepackage[T1]{fontenc}
 \usepackage{natbib}
 
+\title{A Sample Book}
+\author{Ahmed Razic}
+
 \begin{document}
-Hello
+\frontmatter
+\include{front}
+
+\mainmatter
+\include{chap1}
+\include{chap2}
+\appendix
+\include{append}
+
+\backmatter
+\newpage
+\input{backcover.tex}
+
+\bibliographystyle{plainnat}
+\bibliography{learnlatex}
 \end{document}
